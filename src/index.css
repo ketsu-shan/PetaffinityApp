@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Be Vietnam Pro", sans-serif;
+
+  --color-primary: #286c34;
+  --color-primary-dim: #1a5f29;
+  --color-primary-container: #abf4ac;
+  --color-on-primary-container: #185e27;
+  --color-primary-fixed-dim: #9ee59f;
+
+  --color-secondary: #6b5e32;
+  --color-secondary-container: #f4e2a9;
+  --color-on-secondary-container: #5d5126;
+
+  --color-tertiary: #815163;
+  --color-tertiary-container: #f8bbd0;
+  --color-on-tertiary-container: #623648;
+  --color-tertiary-dim: #734557;
+
+  --color-surface: #f9f9f9;
+  --color-surface-container: #eceeee;
+  --color-surface-container-low: #f2f4f4;
+  --color-surface-container-high: #e6e9e9;
+  --color-surface-container-highest: #dfe3e4;
+  --color-surface-container-lowest: #ffffff;
+  
+  --color-on-surface: #2f3334;
+  --color-on-surface-variant: #5b6061;
+  --color-outline: #777b7c;
+  --color-outline-variant: #afb3b3;
+  
+  --color-error: #a73b21;
+  --color-error-container: #fd795a;
+
+  --radius-xl: 3rem;
+  --radius-lg: 2rem;
+}
+
+@layer base {
+  @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap');
+
+  body {
+    @apply bg-surface text-on-surface font-body antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline;
+  }
+}
+
+.glass {
+  @apply bg-surface-container-lowest/70 backdrop-blur-xl;
+}
+
+.organic-shape {
+  border-radius: 63% 37% 54% 46% / 55% 48% 52% 45%;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
