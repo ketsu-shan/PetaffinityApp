@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1242" height="2688" viewBox="0 0 1242 2688">
+  <defs>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="22" stdDeviation="28" flood-color="#DCE8DD" flood-opacity="0.75"/>
+    </filter>
+    <filter id="tinyShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#DDEADD" flood-opacity="0.65"/>
+    </filter>
+    <linearGradient id="petA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F4D1A6"/>
+      <stop offset="55%" stop-color="#C98E62"/>
+      <stop offset="100%" stop-color="#4A332B"/>
+    </linearGradient>
+    <linearGradient id="petB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C8D9D1"/>
+      <stop offset="55%" stop-color="#8AA9A0"/>
+      <stop offset="100%" stop-color="#303A3C"/>
+    </linearGradient>
+    <linearGradient id="petC" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE3B3"/>
+      <stop offset="55%" stop-color="#E79E55"/>
+      <stop offset="100%" stop-color="#6A3B24"/>
+    </linearGradient>
+  </defs>
+  <rect width="1242" height="2688" fill="#F8FAF8"/>
+  
+  <text x="130" y="95" font-size="44" font-weight="800" fill="#111" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif">9:41</text>
+  <rect x="1000" y="56" width="8" height="34" rx="4" fill="#111"/><rect x="1016" y="45" width="8" height="45" rx="4" fill="#111"/><rect x="1032" y="34" width="8" height="56" rx="4" fill="#111"/><rect x="1048" y="22" width="8" height="68" rx="4" fill="#111"/>
+  <path d="M1082 54 Q1114 26 1146 54" stroke="#111" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <path d="M1098 72 Q1114 58 1130 72" stroke="#111" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <rect x="1165" y="39" width="54" height="30" rx="8" fill="none" stroke="#111" stroke-width="6"/>
+  <rect x="1220" y="49" width="7" height="10" rx="3" fill="#111"/>
+  <rect x="1171" y="45" width="36" height="18" rx="5" fill="#8FD89A"/>
+  
+  <text x="55" y="210" font-size="70" font-weight="950" fill="#111" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif">日记</text>
+  <circle cx="352" cy="193" r="42" fill="#EAF7EC"/>
+  <circle cx="352" cy="193" r="20" fill="none" stroke="#8FD89A" stroke-width="6"/>
+  <path d="M340 189 H364 M340 198 H364" stroke="#8FD89A" stroke-width="5" stroke-linecap="round"/>
+  <rect x="45" y="320" width="1152" height="430" rx="54" fill="#FFFFFF" filter="url(#softShadow)"/>
+  <rect x="85" y="362" width="285" height="285" rx="42" fill="url(#petA)"/>
+  <circle cx="185" cy="470" r="16" fill="#111" opacity="0.85"/>
+  <circle cx="275" cy="470" r="16" fill="#111" opacity="0.85"/>
+  <path d="M200 550 Q230 580 260 550" stroke="#221" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <text x="410" y="410" font-size="39" font-weight="900" fill="#111" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif">奶茶第一次完成体检</text>
+  <text x="410" y="470" font-size="28" font-weight="700" fill="#8C9198" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif">奶茶 · 2026.05.26</text>
+  <text x="410" y="538" font-size="33" font-weight="650" fill="#555B60" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif">今天带奶茶去做了年度体检，医生说状态很好，回家路上还买了新的磨牙零食。</text>
+  <rect x="410" y="662" width="214" height="52" rx="26" fill="#EAF7EC"/>
+  <text x="517" y="697" text-anchor="middle" font-size="24" font-weight="850" fill="#0E5C31" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif">成长记录</text>
+  <rect x="45" y="830" width="1152" height="430" rx="54" fill="#FFFFFF" filter="url(#softShadow)"/>
+  <rect x="85" y="872" width="285" height="285" rx="42" fill="url(#petB)"/>
+  <circle cx="185" cy="980" r="16" fill="#111" opacity="0.85"/>
+  <circle cx="275" cy="980" r="16" fill="#111" opacity="0.85"/>
+  <path d="M200 1060 Q230 1090 260 1060" stroke="#221" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <text x="410" y="920" font-size="39" font-weight="900" fill="#111" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif">米卡的午后小憩</text>
+  <text x="410" y="980" font-size="28" font-weight="700" fill="#8C9198" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif">米卡 · 2026.05.24</text>
+  <text x="410" y="1048" font-size="33" font-weight="650" fill="#555B60" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif">阳光刚好落在窗边，米卡睡得很香。记录一下这个软乎乎的下午。</text>
+  <rect x="410" y="1172" width="214" height="52" rx="26" fill="#EAF7EC"/>
+  <text x="517" y="1207" text-anchor="middle" font-size="24" font-weight="850" fill="#0E5C31" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif">成长记录</text>
+  <rect x="45" y="1340" width="1152" height="430" rx="54" fill="#FFFFFF" filter="url(#softShadow)"/>
+  <rect x="85" y="1382" width="285" height="285" rx="42" fill="url(#petC)"/>
+  <circle cx="185" cy="1490" r="16" fill="#111" opacity="0.85"/>
+  <circle cx="275" cy="1490" r="16" fill="#111" opacity="0.85"/>
+  <path d="M200 1570 Q230 1600 260 1570" stroke="#221" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <text x="410" y="1430" font-size="39" font-weight="900" fill="#111" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif">团子的玩具时间</text>
+  <text x="410" y="1490" font-size="28" font-weight="700" fill="#8C9198" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif">团子 · 2026.05.21</text>
+  <text x="410" y="1558" font-size="33" font-weight="650" fill="#555B60" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif">新买的小球很受欢迎，追着跑了二十分钟，最后趴在地毯上休息。</text>
+  <rect x="410" y="1682" width="214" height="52" rx="26" fill="#EAF7EC"/>
+  <text x="517" y="1717" text-anchor="middle" font-size="24" font-weight="850" fill="#0E5C31" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif">成长记录</text>
+  <circle cx="1065" cy="2255" r="78" fill="#8FD89A" filter="url(#softShadow)"/>
+  <path d="M1028 2255 H1102 M1065 2218 V2292" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>
+  
+  <rect x="0" y="2418" width="1242" height="270" fill="#FFFFFF" opacity="0.96"/>
+  <text x="185" y="2505" text-anchor="middle" font-size="58" font-weight="700" fill="#8C8F96" font-family="-apple-system, BlinkMacSystemFont, sans-serif">⌂</text>
+    <text x="185" y="2588" text-anchor="middle" font-size="32" font-weight="700" fill="#8C8F96" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif">首页</text><text x="475" y="2505" text-anchor="middle" font-size="58" font-weight="700" fill="#8C8F96" font-family="-apple-system, BlinkMacSystemFont, sans-serif">▤</text>
+    <text x="475" y="2588" text-anchor="middle" font-size="32" font-weight="700" fill="#8C8F96" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif">账本</text><text x="765" y="2505" text-anchor="middle" font-size="58" font-weight="700" fill="#8FD89A" font-family="-apple-system, BlinkMacSystemFont, sans-serif">▰</text>
+    <text x="765" y="2588" text-anchor="middle" font-size="32" font-weight="700" fill="#8FD89A" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif">日记</text><text x="1055" y="2505" text-anchor="middle" font-size="58" font-weight="700" fill="#8C8F96" font-family="-apple-system, BlinkMacSystemFont, sans-serif">◖</text>
+    <text x="1055" y="2588" text-anchor="middle" font-size="32" font-weight="700" fill="#8C8F96" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif">提醒</text>
+</svg>

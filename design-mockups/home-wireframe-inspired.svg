@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="1280" viewBox="0 0 980 1280">
+  <defs>
+    <style>
+      .page { fill: #f8faf8; }
+      .phone { fill: #fbfdfb; stroke: #101010; stroke-width: 12; }
+      .screen { fill: #f8faf8; }
+      .card { fill: #ffffff; filter: drop-shadow(0 18px 34px rgba(31,41,51,.08)); }
+      .soft { fill: #eaf7ec; }
+      .soft2 { fill: #f0f6f1; }
+      .primary { fill: #91d69b; }
+      .dark { fill: #1d743a; }
+      .ink { fill: #111111; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Arial, sans-serif; }
+      .muted { fill: #8b9098; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Arial, sans-serif; }
+      .whiteText { fill: #ffffff; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Arial, sans-serif; }
+      .line { stroke: #e7ebe7; stroke-width: 2; }
+      .dash { fill: none; stroke: #cfd6d0; stroke-width: 4; stroke-dasharray: 10 8; }
+      .title { font-size: 30px; font-weight: 900; }
+      .h1 { font-size: 34px; font-weight: 900; }
+      .h2 { font-size: 24px; font-weight: 850; }
+      .body { font-size: 18px; font-weight: 650; }
+      .small { font-size: 14px; font-weight: 650; }
+      .tiny { font-size: 12px; font-weight: 700; }
+    </style>
+  </defs>
+  <rect width="980" height="1280" class="page"/>
+  <text x="70" y="76" class="ink title">首页设计稿：顶部问候 + 横向档案区</text>
+  <text x="70" y="112" class="muted body">根据你的草图做成更接近实际界面的版本，减少重复圆形，保留清淡治愈感。</text>
+
+  <g transform="translate(270 160)">
+    <rect x="0" y="0" width="440" height="940" rx="72" class="phone"/>
+    <rect x="20" y="24" width="400" height="892" rx="56" class="screen"/>
+    <rect x="158" y="38" width="124" height="30" rx="15" fill="#101010"/>
+
+    <!-- top safe area -->
+    <g transform="translate(46 108)">
+      <rect x="0" y="0" width="348" height="128" rx="30" class="card"/>
+      <text x="24" y="42" class="ink h2">下午好</text>
+      <text x="24" y="77" class="ink h2">今天也要好好陪伴它</text>
+      <text x="24" y="106" class="muted small">我的宝贝 · 2 位毛孩子</text>
+      <g transform="translate(248 28)">
+        <rect x="0" y="0" width="44" height="44" rx="16" class="soft"/>
+        <circle cx="22" cy="18" r="7" class="primary"/>
+        <path d="M11 35 C14 25,30 25,33 35" class="primary"/>
+      </g>
+      <g transform="translate(300 28)">
+        <rect x="0" y="0" width="44" height="44" rx="16" class="soft2"/>
+        <path d="M14 22 L22 14 L30 22" fill="none" stroke="#91d69b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M16 24 L16 31 L28 31 L28 24" fill="none" stroke="#91d69b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g transform="translate(300 78)">
+        <rect x="0" y="0" width="44" height="30" rx="15" fill="#f6faf6"/>
+        <circle cx="15" cy="15" r="3.5" class="primary"/>
+        <circle cx="22" cy="15" r="3.5" class="primary"/>
+        <circle cx="29" cy="15" r="3.5" class="primary"/>
+      </g>
+    </g>
+
+    <!-- horizontal archive -->
+    <g transform="translate(46 278)">
+      <text x="0" y="0" class="ink body">宠物档案</text>
+      <text x="284" y="0" class="dark small">查看全部</text>
+      <g transform="translate(0 26)">
+        <rect x="0" y="0" width="116" height="136" rx="28" class="card"/>
+        <rect x="22" y="18" width="72" height="72" rx="24" fill="#d8b08c"/>
+        <text x="44" y="112" class="ink small">奶茶</text>
+        <rect x="134" y="0" width="116" height="136" rx="28" class="soft"/>
+        <text x="174" y="55" class="dark h1">＋</text>
+        <text x="179" y="100" class="dark small">添加</text>
+        <rect x="268" y="0" width="116" height="136" rx="28" class="card"/>
+        <rect x="288" y="18" width="76" height="72" rx="24" fill="#c8dacd"/>
+        <text x="314" y="112" class="ink small">米卡</text>
+      </g>
+    </g>
+
+    <!-- main pet card -->
+    <g transform="translate(46 472)">
+      <rect x="0" y="0" width="348" height="212" rx="34" class="card"/>
+      <text x="26" y="45" class="muted small">当前关注</text>
+      <text x="26" y="88" class="ink h1">奶茶</text>
+      <text x="26" y="124" class="muted body">金毛寻回犬 · 4.8kg</text>
+      <rect x="246" y="34" width="70" height="70" rx="24" fill="#d8b08c"/>
+      <rect x="26" y="148" width="86" height="34" rx="17" class="soft"/>
+      <text x="44" y="170" class="dark tiny">陪伴 2年</text>
+      <rect x="124" y="148" width="92" height="34" rx="17" fill="#f4f6f4"/>
+      <text x="144" y="170" class="muted tiny">生日提醒</text>
+      <path d="M310 160 L320 170 L310 180" fill="none" stroke="#cfd6d0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- quick summary -->
+    <g transform="translate(46 710)">
+      <rect x="0" y="0" width="162" height="86" rx="26" class="card"/>
+      <text x="22" y="35" class="muted tiny">本月账单</text>
+      <text x="22" y="64" class="ink body">¥ 0.00</text>
+      <rect x="186" y="0" width="162" height="86" rx="26" class="card"/>
+      <text x="208" y="35" class="muted tiny">今日提醒</text>
+      <text x="208" y="64" class="ink body">0 项</text>
+    </g>
+
+    <!-- tab bar -->
+    <rect x="20" y="806" width="400" height="110" rx="36" fill="#ffffff"/>
+    <g transform="translate(70 836)">
+      <path d="M0 18 L18 2 L36 18 L36 42 L8 42 L8 22 L28 22 L28 42" fill="none" stroke="#91d69b" stroke-width="4" stroke-linejoin="round"/>
+      <text x="4" y="66" class="primary tiny">首页</text>
+    </g>
+    <g transform="translate(166 836)">
+      <rect x="5" y="4" width="28" height="38" rx="4" fill="none" stroke="#989ca3" stroke-width="4"/>
+      <text x="4" y="66" class="muted tiny">账本</text>
+    </g>
+    <g transform="translate(266 836)">
+      <path d="M2 8 C12 1,22 1,36 8 L36 42 C23 35,13 35,2 42 Z" fill="none" stroke="#989ca3" stroke-width="4"/>
+      <text x="4" y="66" class="muted tiny">日记</text>
+    </g>
+    <g transform="translate(354 836)">
+      <path d="M18 4 C8 4,8 16,8 25 L3 35 L33 35 L28 25 C28 16,28 4,18 4 Z" fill="none" stroke="#989ca3" stroke-width="4"/>
+      <text x="2" y="66" class="muted tiny">提醒</text>
+    </g>
+  </g>
+
+  <g transform="translate(70 1158)">
+    <text x="0" y="0" class="ink body">这版的核心变化</text>
+    <text x="0" y="34" class="muted small">1. 顶部安全区变成问候卡，头像/设置/消息收进右侧小按钮；2. 横向档案区只保留宠物入口；3. 下方宠物卡片成为主要视觉。</text>
+  </g>
+</svg>

@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1180" viewBox="0 0 1600 1180">
+  <defs>
+    <style>
+      .bg { fill: #f7faf8; }
+      .phone { fill: #fbfdfb; stroke: #111; stroke-width: 10; }
+      .screen { fill: #f8faf8; }
+      .card { fill: #fff; filter: drop-shadow(0 18px 28px rgba(31,41,51,.08)); }
+      .soft { fill: #e9f7eb; }
+      .green { fill: #91d69b; }
+      .darkgreen { fill: #207239; }
+      .text { fill: #111; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Arial, sans-serif; }
+      .muted { fill: #8a8f98; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Arial, sans-serif; }
+      .line { stroke: #e8ebe8; stroke-width: 2; }
+      .dash { fill: none; stroke: #d7dbd8; stroke-width: 4; stroke-dasharray: 9 8; }
+      .outline { fill: none; stroke: #91d69b; stroke-width: 5; }
+      .pet1 { fill: #d9b28f; }
+      .pet2 { fill: #bdd7c4; }
+      .pet3 { fill: #f6cf8c; }
+      .chip { fill: #eaf7eb; }
+      .tab { fill: #fff; }
+      .title { font-size: 32px; font-weight: 800; }
+      .label { font-size: 19px; font-weight: 700; }
+      .small { font-size: 15px; font-weight: 600; }
+      .tiny { font-size: 12px; font-weight: 600; }
+    </style>
+  </defs>
+  <rect width="1600" height="1180" class="bg"/>
+  <text x="70" y="70" class="text title">宠昵首页与筛选按钮方案</text>
+  <text x="70" y="105" class="muted small">先选方向：减少重复圆形头像；把筛选收回到标题旁的小按钮；提醒页也加入同样筛选。</text>
+
+  <!-- Filter proposal -->
+  <g transform="translate(70 145)">
+    <rect x="0" y="0" width="1460" height="150" rx="28" class="card"/>
+    <text x="34" y="48" class="text label">日记 / 提醒页标题栏推荐</text>
+    <text x="34" y="82" class="muted small">把筛选按钮放到标题右侧，不再占一张大卡；提醒页同款。</text>
+    <g transform="translate(790 36)">
+      <text x="0" y="50" class="text" style="font-size:44px;font-weight:900;">日记</text>
+      <rect x="118" y="15" width="92" height="48" rx="24" class="chip"/>
+      <circle cx="144" cy="39" r="11" fill="none" stroke="#91d69b" stroke-width="4"/>
+      <path d="M159 35 L169 43 L179 33" fill="none" stroke="#91d69b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="222" y="49" class="muted small">小按钮仅显示“筛选”图标，点开选择宠物</text>
+    </g>
+  </g>
+
+  <!-- Phone A -->
+  <g transform="translate(70 345)">
+    <text x="0" y="-24" class="text label">方案 A：个人信息条 + 宠物缩略头像</text>
+    <text x="0" y="2" class="muted small">保留宠物头像圆，但减少个人头像圆的存在感；适合你现在的结构，改动最小。</text>
+    <rect x="0" y="30" width="420" height="780" rx="56" class="phone"/>
+    <rect x="18" y="50" width="384" height="740" rx="42" class="screen"/>
+    <rect x="152" y="62" width="116" height="28" rx="14" fill="#111"/>
+    <text x="42" y="145" class="text" style="font-size:36px;font-weight:900;">首页</text>
+    <rect x="42" y="176" width="336" height="86" rx="26" class="card"/>
+    <rect x="62" y="196" width="48" height="48" rx="16" class="soft"/>
+    <circle cx="86" cy="216" r="8" class="green"/>
+    <path d="M74 240 C77 228,95 228,98 240" class="green"/>
+    <text x="128" y="212" class="text small">还没有个人信息</text>
+    <text x="128" y="240" class="muted tiny">点击完善头像和昵称</text>
+    <rect x="286" y="203" width="70" height="34" rx="17" class="chip"/>
+    <text x="306" y="225" class="darkgreen tiny">编辑</text>
+
+    <g transform="translate(42 300)">
+      <circle cx="35" cy="35" r="35" class="pet1"/>
+      <text x="19" y="84" class="text tiny">奶茶</text>
+      <circle cx="125" cy="35" r="35" class="pet2"/>
+      <text x="109" y="84" class="text tiny">米卡</text>
+      <circle cx="215" cy="35" r="35" class="dash"/>
+      <text x="201" y="84" class="muted tiny">添加</text>
+    </g>
+
+    <rect x="42" y="430" width="336" height="170" rx="30" class="card"/>
+    <circle cx="98" cy="490" r="38" class="pet1"/>
+    <text x="150" y="485" class="text" style="font-size:32px;font-weight:900;">奶茶</text>
+    <text x="150" y="520" class="muted small">2023.05.04 · 4.8kg</text>
+    <text x="300" y="485" class="green" style="font-size:24px;font-weight:900;">2年</text>
+    <line x1="62" y1="548" x2="358" y2="548" class="line"/>
+    <text x="70" y="580" class="muted small">今日提醒：年度联苗接种</text>
+    <rect x="18" y="700" width="384" height="90" rx="34" class="tab"/>
+  </g>
+
+  <!-- Phone B -->
+  <g transform="translate(590 345)">
+    <text x="0" y="-24" class="text label">方案 B：宠物横向卡片替代圆圈</text>
+    <text x="0" y="2" class="muted small">最少圆形重复，顶部更像工作台；我个人更推荐这个。</text>
+    <rect x="0" y="30" width="420" height="780" rx="56" class="phone"/>
+    <rect x="18" y="50" width="384" height="740" rx="42" class="screen"/>
+    <rect x="152" y="62" width="116" height="28" rx="14" fill="#111"/>
+    <g transform="translate(42 122)">
+      <rect x="0" y="0" width="336" height="116" rx="30" class="card"/>
+      <text x="22" y="43" class="text" style="font-size:30px;font-weight:900;">宠昵</text>
+      <text x="22" y="75" class="muted small">记录和 2 位毛孩子的日常</text>
+      <rect x="236" y="28" width="72" height="48" rx="24" class="chip"/>
+      <text x="259" y="59" class="darkgreen" style="font-size:26px;font-weight:900;">＋</text>
+    </g>
+    <g transform="translate(42 272)">
+      <rect x="0" y="0" width="250" height="92" rx="28" class="card"/>
+      <rect x="18" y="18" width="56" height="56" rx="18" class="pet1"/>
+      <text x="92" y="38" class="text small">奶茶</text>
+      <text x="92" y="65" class="muted tiny">金毛 · 4.8kg</text>
+      <rect x="270" y="0" width="92" height="92" rx="28" class="soft"/>
+      <text x="299" y="55" class="darkgreen" style="font-size:32px;font-weight:800;">＋</text>
+    </g>
+    <rect x="42" y="405" width="336" height="180" rx="30" class="card"/>
+    <text x="66" y="452" class="text small">最近陪伴</text>
+    <text x="66" y="500" class="text" style="font-size:34px;font-weight:900;">奶茶</text>
+    <text x="66" y="533" class="muted small">到家 730 天 · 4.8kg</text>
+    <rect x="274" y="448" width="72" height="72" rx="22" class="pet1"/>
+    <line x1="66" y1="552" x2="354" y2="552" class="line"/>
+    <text x="66" y="580" class="muted small">今天：驱虫提醒 18:00</text>
+    <rect x="18" y="700" width="384" height="90" rx="34" class="tab"/>
+  </g>
+
+  <!-- Phone C -->
+  <g transform="translate(1110 345)">
+    <text x="0" y="-24" class="text label">方案 C：大宠物卡 + 个人入口变图标</text>
+    <text x="0" y="2" class="muted small">更轻、更像正式工具；个人资料只放右上角，首页聚焦宠物卡片。</text>
+    <rect x="0" y="30" width="420" height="780" rx="56" class="phone"/>
+    <rect x="18" y="50" width="384" height="740" rx="42" class="screen"/>
+    <rect x="152" y="62" width="116" height="28" rx="14" fill="#111"/>
+    <text x="42" y="145" class="text" style="font-size:36px;font-weight:900;">我的宠物</text>
+    <rect x="326" y="105" width="52" height="52" rx="18" class="soft"/>
+    <circle cx="352" cy="126" r="7" class="green"/>
+    <path d="M342 148 C344 138,360 138,362 148" class="green"/>
+    <rect x="42" y="190" width="336" height="245" rx="34" class="card"/>
+    <rect x="72" y="222" width="126" height="126" rx="34" class="pet1"/>
+    <text x="222" y="252" class="text" style="font-size:34px;font-weight:900;">奶茶</text>
+    <text x="222" y="288" class="muted small">金毛寻回犬</text>
+    <rect x="222" y="310" width="86" height="34" rx="17" class="chip"/>
+    <text x="241" y="332" class="darkgreen tiny">730天</text>
+    <line x1="72" y1="374" x2="348" y2="374" class="line"/>
+    <text x="72" y="405" class="muted small">今日提醒：年度联苗接种、驱虫</text>
+    <rect x="42" y="462" width="336" height="84" rx="26" fill="#eef8ef"/>
+    <text x="70" y="512" class="darkgreen small">＋ 添加另一只宠物</text>
+    <rect x="18" y="700" width="384" height="90" rx="34" class="tab"/>
+  </g>
+
+  <g transform="translate(70 1110)">
+    <text x="0" y="0" class="muted small">建议：先做筛选按钮小改；首页我推荐方案 B，如果你想更“清爽正式”，选方案 C。</text>
+  </g>
+</svg>

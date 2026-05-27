@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ketsu-shan.github.io/PetaffinityApp/sitemap.xml
