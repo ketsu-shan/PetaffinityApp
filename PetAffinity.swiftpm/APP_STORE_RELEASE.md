@@ -5,8 +5,8 @@
 - App display name: `宠昵` for Simplified Chinese, `PetAffinity` for English
 - Bundle ID: `com.tahiti.petaffinity`
 - Team ID: `56HDZ4J3G9`
-- Version: `1.0`
-- Build: `1`
+- Version: `2.0`
+- Build: `3`
 - Minimum iOS: `16.0`
 
 Before uploading, confirm the Bundle ID matches the App Identifier and App Store Connect app record. If you prefer a company or personal domain, replace `com.tahiti.petaffinity` in `Package.swift`.

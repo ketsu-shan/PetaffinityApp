@@ -19,8 +19,8 @@ let package = Package(
             targets: ["AppModule"],
             bundleIdentifier: "com.tahiti.petaffinity",
             teamIdentifier: "56HDZ4J3G9",
-            displayVersion: "1.0",
-            bundleVersion: "2",
+            displayVersion: "2.0",
+            bundleVersion: "3",
             appIcon: .asset("AppIcon"),
             supportedDeviceFamilies: [
                 .phone
